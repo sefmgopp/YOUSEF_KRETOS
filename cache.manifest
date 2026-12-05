@@ -1,0 +1,9 @@
+CACHE MANIFEST
+# v1.0 - Shorohat PS4 Host
+
+CACHE:
+index.html
+logo.png
+
+NETWORK:
+*
